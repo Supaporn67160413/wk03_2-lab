@@ -16,6 +16,41 @@
         line-height: 1.6;
         color: #333;
       }
+
+      /* Navbar - Flexbox*/
+      nav {
+        display: flex;
+        justify-content: space-between; /*อยู่ชิดบรรทัด ทั้ง 2 ฝั่ง*/
+        align-items: center; /*อยู่ตรงกลางระหว่างบรรทัด*/
+        background: #2c3e50; /*เปลี่ยนสีพื้นหลัง*/
+        padding: 1rem 2rem;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      .logo {
+        color: white; /*สีตัวหนังสือสีขาว*/
+        font-size: 1.5rem;
+        font-weight: bold; /*ตัวหนาขึ้น*/
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 2rem; /*ช่องว่าง*/
+        list-style: none; /*ไม่มีจุดด้านหน้า*/
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none; /*ไม่มีเส้นใต้*/
+        transition: color 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: #3498db; /*เวลาเอาเมาส์ไปชี้จะเป็นสีฟ้า*/
+      }
     </style>
   </head>
   <body>
