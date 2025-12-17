@@ -90,6 +90,56 @@
       .hero-btn:hover {
         background: #e67e22;
       }
+
+      /* Container */
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+
+      /* Main Content - Flexbox */
+      .main-content {
+        display: flex;
+        gap: 2rem;
+        max-width: 3rem 0;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        flex: 0 0 250px; /* เพิ่มระยะห่าง*/
+      }
+
+      .sidebar-box {
+        background: #ecf0f1;
+        padding: 1.5rem;
+        border-radius: 8px;
+        margin-bottom: 1.5rem; /*แต่ละ box ห่างกัน 1.5 rem*/
+      }
+
+      .sidebar-box h3 {
+        color: #2c3e50;
+        margin-bottom: 1rem; /*ระยะห่าวด้านล่าง 1 rem*/
+        border-bottom: 2px solid #3498db; /*เส้นใต้แต่ละหัวข้อ หนา 2 px และเป็นสีฟ้า*/
+        padding-bottom: 0.5rem;
+      }
+
+      .sidebar-box ul {
+        list-style: none; /* ไม่มีจุดข้างหน้า */
+      }
+
+      .sidebar-box ul li {
+        padding: 0.5rem 0; /*ความกว้างแตละอัน กว้าง 0.5 rem*/
+      }
+
+      .sidebar-box a {
+        color: #3498db;
+        text-decoration: none; /*ไม่มีเส้นใต้ลิงค์*/
+      }
+
+      .sidebar-box a:hover {
+        text-decoration: underline; /*เวลาเอาเมาส์ไปชี้จะีเส้นใต้*/
+      }
     </style>
   </head>
   <body>
