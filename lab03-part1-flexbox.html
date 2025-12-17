@@ -51,6 +51,45 @@
       .nav-links a:hover {
         color: #3498db; /*เวลาเอาเมาส์ไปชี้จะเป็นสีฟ้า*/
       }
+
+      /* Hero Section - Flexbox */
+      .hero {
+        display: flex;
+        flex-direction: column; /*เรียงกันแบบคอลัมน์*/
+        justify-content: center;
+        align-items: center; /*อยู่ตรงกลาง*/
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /*ผสมสี*/
+        color: white;
+        padding: 4rem 2rem;
+        text-align: center;
+        min-height: 400px;
+      }
+
+      .hero h1 {
+        font-size: 3rem; /*ขนาดตัวอักษรใหญ่กว่า 3 เท่า*/
+        margin-bottom: 1rem; /*ขนาดห่างด้านล่าง 1 เท่า*/
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        opacity: 0.9; /*ความโปร่งใส*/
+      }
+
+      .hero-btn {
+        background: #f39c12; /*สีปุ่มเป็นสีส้ม*/
+        color: white; /*ตัวหนังสือสีขาว*/
+        padding: 0.8rem 2rem;
+        border: none; /*ไม่มี border */
+        border-radius: 5px; /*ความโค้ง*/
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .hero-btn:hover {
+        background: #e67e22;
+      }
     </style>
   </head>
   <body>
